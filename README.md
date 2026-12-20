@@ -162,4 +162,4 @@ Even though you can use the anon apikey, still, its suggested for you to [obtain
 
 ## License
 
-MIT
+[MIT + NO CLAUDE License (MITNC-1.0)](LICENSE)
